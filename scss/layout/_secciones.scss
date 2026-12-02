@@ -46,7 +46,7 @@ article {
     padding: 32px;
 
     h1 {
-        color: v.$color-principal;
+        color: v.$color-oscuro;
     }
 
     p,
@@ -65,7 +65,7 @@ article {
     gap: 20px;
 
     h1 {
-        color: v.$color-principal;
+        color: v.$color-oscuro;
     }
 
     p {
@@ -79,7 +79,7 @@ article {
     border-radius: v.$radio-componente;
 
     h2 {
-        color: v.$color-principal;
+        color: v.$color-oscuro;
     }
 
     p {
@@ -89,8 +89,13 @@ article {
     a {
         color: v.$color-oscuro;
 
-        &:hover {
-            color: v.$color-principal;
+        &:hover,
+        &:active {
+            color: v.$color-oscuro;
+        }
+
+        &:focus-visible {
+            @include m.foco(v.$color-oscuro, 2px, 3px);
         }
     }
 }
@@ -101,7 +106,7 @@ article {
     border-radius: v.$radio-componente;
 
     h2 {
-        color: v.$color-principal;
+        color: v.$color-oscuro;
     }
 
     > p {

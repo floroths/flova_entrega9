@@ -18,7 +18,7 @@
 
 /* VARIANTES DE BOTONES */
 @mixin button-variant(
-    $bg-color: v.$color-principal,
+    $bg-color: v.$color-oscuro,
     $text-color: v.$color-blanco
 ) {
     background-color: $bg-color;

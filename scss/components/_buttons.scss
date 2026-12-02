@@ -13,7 +13,7 @@
 /* BOTÓN DEL FORMULARIO */
 form button {
     @extend %boton-base;
-    @include m.button-variant(v.$color-principal);
+    @include m.button-variant(v.$color-oscuro);
 
     width: 100%;
     max-width: 70ch;
@@ -22,7 +22,8 @@ form button {
     font-size: 1rem;
 
     &:hover {
-        background-color: v.$color-oscuro;
+        background-color: v.$color-secundario;
+        color: v.$color-oscuro;
     }
 
     &:focus-visible {
@@ -48,7 +49,7 @@ form button {
     }
 
     &:focus-visible {
-        @include m.foco(v.$color-principal, 3px, 3px);
+        @include m.foco(v.$color-oscuro, 3px, 3px);
     }
 
     &:active {

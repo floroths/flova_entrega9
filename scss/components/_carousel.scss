@@ -17,24 +17,46 @@
 
     .carousel-control-prev,
     .carousel-control-next {
+        opacity: 1;
+
         transition: background-color 0.3s ease,
                     opacity 0.3s ease;
 
         &:hover {
-            background-color: rgba(v.$color-oscuro, 0.35);
+            background-color: v.$color-carousel-hover;
+        }
+
+        &:focus-visible {
+            @include m.foco(v.$color-secundario, 3px, -4px);
+        }
+
+        &:active {
+            background-color: v.$color-carousel-active;
+        }
+    }
+
+    .carousel-control-prev-icon,
+    .carousel-control-next-icon {
+        background-color: v.$color-oscuro;
+        border-radius: 50%;
+        width: 40px;
+        height: 40px;
+        background-size: 60%;
+    }
+
+    .carousel-indicators button {
+        background-color: v.$color-blanco;
+        border: 2px solid v.$color-oscuro;
+        opacity: 1;
+
+        &.active {
+            background-color: v.$color-oscuro;
+            border-color: v.$color-blanco;
         }
 
         &:focus-visible {
             @include m.foco(v.$color-secundario, 3px, 2px);
         }
-
-        &:active {
-            background-color: rgba(v.$color-oscuro, 0.6);
-        }
-    }
-
-    .carousel-indicators button:focus-visible {
-        @include m.foco(v.$color-secundario, 3px, 2px);
     }
 }
 

@@ -33,12 +33,7 @@
         }
 
         &:focus-visible {
-            @include m.foco(v.$color-principal, 3px, -3px);
-        }
-
-        &:active {
-            background-color: v.$color-principal;
-            color: v.$color-blanco;
+            @include m.foco(v.$color-oscuro, 3px, -3px);
         }
 
         &:not(.collapsed) {
@@ -46,8 +41,17 @@
             color: v.$color-oscuro;
         }
 
+        &:active {
+            background-color: v.$color-oscuro;
+            color: v.$color-blanco;
+        }
+
         &::after {
             transition: transform 0.3s ease;
+        }
+
+        &:active::after {
+            filter: brightness(0) invert(1);
         }
     }
 
@@ -56,6 +60,10 @@
         color: v.$color-oscuro;
         padding: 20px;
         line-height: 1.6;
+
+        p {
+            color: v.$color-oscuro;
+        }
     }
 }
 

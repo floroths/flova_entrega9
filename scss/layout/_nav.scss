@@ -7,7 +7,7 @@
     padding: 20px;
 
     .nav-link {
-        color: v.$color-principal;
+        color: v.$color-oscuro;
         font-weight: 400;
         text-decoration: none;
         padding: 8px 12px;
@@ -21,11 +21,11 @@
 
         &:focus-visible {
             color: v.$color-oscuro;
-            @include m.foco(v.$color-principal, 2px, 3px);
+            @include m.foco(v.$color-oscuro, 2px, 3px);
         }
 
         &:active {
-            background-color: v.$color-principal;
+            background-color: v.$color-oscuro;
             color: v.$color-blanco;
         }
 
@@ -51,7 +51,7 @@
 
 /* BOTÓN HAMBURGUESA */
 .navbar-toggler {
-    border: 1px solid v.$color-principal;
+    border: 1px solid v.$color-oscuro;
     padding: 8px;
     transition: background-color 0.3s ease;
 

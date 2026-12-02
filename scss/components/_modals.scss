@@ -1,4 +1,5 @@
 @use '../utilities/variables' as v;
+@use '../utilities/mixins' as m;
 
 /* MODALES BOOTSTRAP */
 .modal-content {
@@ -7,13 +8,24 @@
 }
 
 .modal-title {
-    color: v.$color-principal;
+    color: v.$color-oscuro;
 }
 
 .modal-body {
     p,
     a {
         color: v.$color-oscuro;
+    }
+
+    a {
+        &:hover,
+        &:active {
+            color: v.$color-oscuro;
+        }
+
+        &:focus-visible {
+            @include m.foco(v.$color-oscuro, 2px, 3px);
+        }
     }
 }
 

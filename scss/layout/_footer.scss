@@ -1,18 +1,28 @@
 @use '../utilities/variables' as v;
+@use '../utilities/mixins' as m;
 
 /* FOOTER */
 footer {
     background-color: v.$color-secundario;
-    color: v.$color-principal;
+    color: v.$color-oscuro;
     padding: 32px;
     text-align: center;
 
     p {
-        color: v.$color-principal;
+        color: v.$color-oscuro;
         margin: 0 auto;
     }
 
     a {
         color: v.$color-oscuro;
+
+        &:hover,
+        &:active {
+            color: v.$color-oscuro;
+        }
+
+        &:focus-visible {
+            @include m.foco(v.$color-oscuro, 2px, 3px);
+        }
     }
 }

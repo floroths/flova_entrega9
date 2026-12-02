@@ -6,7 +6,7 @@
     background-color: v.$color-secundario;
 
     h2 {
-        color: v.$color-principal;
+        color: v.$color-oscuro;
     }
 
     > p {
@@ -31,10 +31,17 @@ input,
 textarea {
     width: 100%;
     padding: v.$espaciado-base + 2px;
-    border: none;
+    border: 1px solid v.$color-oscuro;
     border-radius: v.$radio-componente;
+    background-color: v.$color-blanco;
+    color: v.$color-oscuro;
     font-family: inherit;
     font-size: 1rem;
+
+    &::placeholder {
+        color: v.$color-texto-nosotras;
+        opacity: 1;
+    }
 
     &:focus-visible {
         @include m.foco(v.$color-oscuro, 2px, 2px);

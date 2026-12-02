@@ -60,7 +60,7 @@ p {
 /* BODY */
 body {
   font-family: "Xmind", sans-serif;
-  background-color: #03a19a;
+  background-color: #006b66;
   line-height: 1.6;
 }
 
@@ -110,7 +110,7 @@ header {
   padding: 20px;
 }
 .navbar .nav-link {
-  color: #03a19a;
+  color: #006b66;
   font-weight: 400;
   text-decoration: none;
   padding: 8px 12px;
@@ -122,11 +122,11 @@ header {
 }
 .navbar .nav-link:focus-visible {
   color: #006b66;
-  outline: 2px solid #03a19a;
+  outline: 2px solid #006b66;
   outline-offset: 3px;
 }
 .navbar .nav-link:active {
-  background-color: #03a19a;
+  background-color: #006b66;
   color: #ffffff;
 }
 .navbar .nav-link.active {
@@ -148,7 +148,7 @@ header {
 
 /* BOTÓN HAMBURGUESA */
 .navbar-toggler {
-  border: 1px solid #03a19a;
+  border: 1px solid #006b66;
   padding: 8px;
   transition: background-color 0.3s ease;
 }
@@ -176,16 +176,23 @@ header {
 /* FOOTER */
 footer {
   background-color: #a7e4cf;
-  color: #03a19a;
+  color: #006b66;
   padding: 32px;
   text-align: center;
 }
 footer p {
-  color: #03a19a;
+  color: #006b66;
   margin: 0 auto;
 }
 footer a {
   color: #006b66;
+}
+footer a:hover, footer a:active {
+  color: #006b66;
+}
+footer a:focus-visible {
+  outline: 2px solid #006b66;
+  outline-offset: 3px;
 }
 
 /* SECCIONES */
@@ -235,7 +242,7 @@ article {
   padding: 32px;
 }
 .presentacion-proyectos h1 {
-  color: #03a19a;
+  color: #006b66;
 }
 .presentacion-proyectos p,
 .presentacion-proyectos h3,
@@ -252,10 +259,10 @@ article {
   gap: 20px;
 }
 .nosotras h1 {
-  color: #03a19a;
+  color: #006b66;
 }
 .nosotras p {
-  color: #a28c75;
+  color: #75604c;
 }
 
 /* PRESENTACIÓN DEL EQUIPO */
@@ -264,7 +271,7 @@ article {
   border-radius: 12px;
 }
 .presentacion-equipo h2 {
-  color: #03a19a;
+  color: #006b66;
 }
 .presentacion-equipo p {
   color: #006b66;
@@ -272,8 +279,12 @@ article {
 .presentacion-equipo a {
   color: #006b66;
 }
-.presentacion-equipo a:hover {
-  color: #03a19a;
+.presentacion-equipo a:hover, .presentacion-equipo a:active {
+  color: #006b66;
+}
+.presentacion-equipo a:focus-visible {
+  outline: 2px solid #006b66;
+  outline-offset: 3px;
 }
 
 /* PREGUNTAS FRECUENTES */
@@ -282,7 +293,7 @@ article {
   border-radius: 12px;
 }
 .preguntas-frecuentes h2 {
-  color: #03a19a;
+  color: #006b66;
 }
 .preguntas-frecuentes > p {
   color: #006b66;
@@ -407,7 +418,7 @@ article {
 
 /* BOTÓN DEL FORMULARIO */
 form button {
-  background-color: #03a19a;
+  background-color: #006b66;
   color: #ffffff;
   width: 100%;
   max-width: 70ch;
@@ -416,7 +427,8 @@ form button {
   font-size: 1rem;
 }
 form button:hover {
-  background-color: #006b66;
+  background-color: #a7e4cf;
+  color: #006b66;
 }
 form button:focus-visible {
   outline: 2px solid #006b66;
@@ -438,7 +450,7 @@ form button:active {
   border-color: #006b66;
 }
 .btn-flova:focus-visible {
-  outline: 3px solid #03a19a;
+  outline: 3px solid #006b66;
   outline-offset: 3px;
 }
 .btn-flova:active {
@@ -518,6 +530,7 @@ form button:active {
 }
 #carouselProyectos .carousel-control-prev,
 #carouselProyectos .carousel-control-next {
+  opacity: 1;
   transition: background-color 0.3s ease, opacity 0.3s ease;
 }
 #carouselProyectos .carousel-control-prev:hover,
@@ -527,11 +540,28 @@ form button:active {
 #carouselProyectos .carousel-control-prev:focus-visible,
 #carouselProyectos .carousel-control-next:focus-visible {
   outline: 3px solid #a7e4cf;
-  outline-offset: 2px;
+  outline-offset: -4px;
 }
 #carouselProyectos .carousel-control-prev:active,
 #carouselProyectos .carousel-control-next:active {
   background-color: rgba(0, 107, 102, 0.6);
+}
+#carouselProyectos .carousel-control-prev-icon,
+#carouselProyectos .carousel-control-next-icon {
+  background-color: #006b66;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  background-size: 60%;
+}
+#carouselProyectos .carousel-indicators button {
+  background-color: #ffffff;
+  border: 2px solid #006b66;
+  opacity: 1;
+}
+#carouselProyectos .carousel-indicators button.active {
+  background-color: #006b66;
+  border-color: #ffffff;
 }
 #carouselProyectos .carousel-indicators button:focus-visible {
   outline: 3px solid #a7e4cf;
@@ -565,7 +595,7 @@ form button:active {
   background-color: #a7e4cf;
 }
 .formulario-contacto h2 {
-  color: #03a19a;
+  color: #006b66;
 }
 .formulario-contacto > p {
   color: #006b66;
@@ -591,10 +621,17 @@ input,
 textarea {
   width: 100%;
   padding: 12px;
-  border: none;
+  border: 1px solid #006b66;
   border-radius: 12px;
+  background-color: #ffffff;
+  color: #006b66;
   font-family: inherit;
   font-size: 1rem;
+}
+input::placeholder,
+textarea::placeholder {
+  color: #75604c;
+  opacity: 1;
 }
 input:focus-visible,
 textarea:focus-visible {
@@ -629,12 +666,19 @@ textarea:focus-visible {
 }
 
 .modal-title {
-  color: #03a19a;
+  color: #006b66;
 }
 
 .modal-body p,
 .modal-body a {
   color: #006b66;
+}
+.modal-body a:hover, .modal-body a:active {
+  color: #006b66;
+}
+.modal-body a:focus-visible {
+  outline: 2px solid #006b66;
+  outline-offset: 3px;
 }
 
 .modal-header {
@@ -674,25 +718,31 @@ textarea:focus-visible {
   background-color: #a7e4cf;
 }
 #accordionFlova .accordion-button:focus-visible {
-  outline: 3px solid #03a19a;
+  outline: 3px solid #006b66;
   outline-offset: -3px;
-}
-#accordionFlova .accordion-button:active {
-  background-color: #03a19a;
-  color: #ffffff;
 }
 #accordionFlova .accordion-button:not(.collapsed) {
   background-color: #a7e4cf;
   color: #006b66;
 }
+#accordionFlova .accordion-button:active {
+  background-color: #006b66;
+  color: #ffffff;
+}
 #accordionFlova .accordion-button::after {
   transition: transform 0.3s ease;
+}
+#accordionFlova .accordion-button:active::after {
+  filter: brightness(0) invert(1);
 }
 #accordionFlova .accordion-body {
   background-color: #ffffff;
   color: #006b66;
   padding: 20px;
   line-height: 1.6;
+}
+#accordionFlova .accordion-body p {
+  color: #006b66;
 }
 
 /* ACCESIBILIDAD */
