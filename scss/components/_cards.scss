@@ -38,17 +38,6 @@ $icono-base: 120px;
     margin: 0 auto 12px;
 }
 
-/* ACCESIBILIDAD */
-@media (prefers-reduced-motion: reduce) {
-    .servicios-grid article {
-        transition: none;
-
-        &:hover {
-            transform: none;
-        }
-    }
-}
-
 /* RESPONSIVE TABLET */
 @media (min-width: v.$tablet) {
     .icono-servicio {
