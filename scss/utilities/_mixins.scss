@@ -24,9 +24,3 @@
     background-color: $bg-color;
     color: $text-color;
 }
-
-/* FOCO VISIBLE PARA ACCESIBILIDAD */
-@mixin foco($color, $grosor: 2px, $offset: 3px) {
-    outline: $grosor solid $color;
-    outline-offset: $offset;
-}

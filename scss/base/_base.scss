@@ -1,14 +1,4 @@
 @use '../utilities/variables' as v;
-@use '../utilities/mixins' as m;
-
-/* VARIABLES CSS GLOBALES */
-:root {
-    --color-principal: #{v.$color-principal};
-    --color-secundario: #{v.$color-secundario};
-    --color-oscuro: #{v.$color-oscuro};
-    --color-blanco: #{v.$color-blanco};
-    --color-crema: #{v.$color-crema};
-}
 
 /* RESET UNIVERSAL */
 * {
@@ -34,10 +24,6 @@ a {
 
     &:hover {
         color: v.$color-secundario;
-    }
-
-    &:focus-visible {
-        @include m.foco(v.$color-secundario, 2px, 3px);
     }
 
     &:active {

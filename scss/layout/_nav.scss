@@ -1,12 +1,11 @@
 @use '../utilities/variables' as v;
-@use '../utilities/mixins' as m;
 
-/* NAVBAR BOOTSTRAP */
-.navbar {
+/* MENÚ FLOVA */
+.menu-flova {
     background-color: v.$color-blanco;
     padding: 20px;
 
-    .nav-link {
+    .enlace-menu-flova {
         color: v.$color-oscuro;
         font-weight: 400;
         text-decoration: none;
@@ -19,24 +18,14 @@
             background-color: v.$color-secundario;
         }
 
-        &:focus-visible {
-            color: v.$color-oscuro;
-            @include m.foco(v.$color-oscuro, 2px, 3px);
-        }
-
         &:active {
             background-color: v.$color-oscuro;
             color: v.$color-blanco;
         }
-
-        &.active {
-            color: v.$color-oscuro;
-            font-weight: 400;
-        }
     }
 }
 
-.navbar-brand {
+.marca-flova {
     margin: 0;
 
     img {
@@ -45,23 +34,18 @@
     }
 }
 
-.navbar-nav {
+.lista-menu-flova {
     gap: 12px;
 }
 
 /* BOTÓN HAMBURGUESA */
-.navbar-toggler {
+.hamburguesa-flova {
     border: 1px solid v.$color-oscuro;
     padding: 8px;
     transition: background-color 0.3s ease;
 
     &:hover {
         background-color: v.$color-secundario;
-    }
-
-    &:focus-visible {
-        @include m.foco(v.$color-oscuro, 2px, 3px);
-        box-shadow: none;
     }
 
     &:active {
@@ -71,11 +55,11 @@
 
 /* RESPONSIVE DESKTOP */
 @media (min-width: v.$desktop) {
-    .navbar-nav {
+    .lista-menu-flova {
         gap: 20px;
     }
 
-    .navbar .nav-link {
+    .menu-flova .enlace-menu-flova {
         padding: 16px;
     }
 }

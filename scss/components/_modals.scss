@@ -1,17 +1,16 @@
 @use '../utilities/variables' as v;
-@use '../utilities/mixins' as m;
 
-/* MODALES BOOTSTRAP */
-.modal-content {
+/* MODALES FLOVA */
+.contenido-modal-flova {
     background-color: v.$color-crema;
     border-radius: v.$radio-componente;
 }
 
-.modal-title {
+.titulo-modal-flova {
     color: v.$color-oscuro;
 }
 
-.modal-body {
+.cuerpo-modal-flova {
     p,
     a {
         color: v.$color-oscuro;
@@ -22,17 +21,13 @@
         &:active {
             color: v.$color-oscuro;
         }
-
-        &:focus-visible {
-            @include m.foco(v.$color-oscuro, 2px, 3px);
-        }
     }
 }
 
-.modal-header {
+.encabezado-modal-flova {
     border-bottom: 1px solid v.$color-secundario;
 }
 
-.modal-footer {
+.pie-modal-flova {
     border-top: 1px solid v.$color-secundario;
 }

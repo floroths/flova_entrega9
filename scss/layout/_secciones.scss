@@ -7,12 +7,10 @@ section {
     background-color: v.$color-fondo-seccion;
     margin: 16px;
     padding: 20px;
-    @include m.columna(20px);
 }
 
 /* ARTÍCULOS */
 article {
-    @include m.columna(12px);
     padding: 20px;
 }
 
@@ -58,11 +56,9 @@ article {
 
 /* NOSOTRAS */
 .nosotras {
-    display: flex;
-    flex-direction: column;
+    @include m.columna(20px);
     align-items: center;
     background-color: v.$color-crema;
-    gap: 20px;
 
     h1 {
         color: v.$color-oscuro;
@@ -92,10 +88,6 @@ article {
         &:hover,
         &:active {
             color: v.$color-oscuro;
-        }
-
-        &:focus-visible {
-            @include m.foco(v.$color-oscuro, 2px, 3px);
         }
     }
 }

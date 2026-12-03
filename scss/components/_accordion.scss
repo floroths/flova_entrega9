@@ -1,30 +1,27 @@
 @use '../utilities/variables' as v;
-@use '../utilities/mixins' as m;
 
-/* ACCORDION BOOTSTRAP */
-#accordionFlova {
+/* ACORDEÓN FLOVA */
+.acordeon-flova {
     width: 100%;
-    max-width: 100%;
     margin: 0 auto;
     display: grid;
     grid-template-columns: 1fr;
     gap: 20px;
 
-    .accordion-item {
+    .pregunta-flova {
         background-color: v.$color-blanco;
         border: none;
         border-radius: v.$radio-componente;
         overflow: hidden;
     }
 
-    .accordion-button {
+    .boton-acordeon-flova {
         background-color: v.$color-blanco;
         color: v.$color-oscuro;
         font-weight: 600;
         font-size: 1rem;
         padding: 20px;
         border-radius: 0;
-        box-shadow: none;
         transition: background-color 0.3s ease,
                     color 0.3s ease;
 
@@ -32,57 +29,24 @@
             background-color: v.$color-secundario;
         }
 
-        &:focus-visible {
-            @include m.foco(v.$color-oscuro, 3px, -3px);
-        }
-
         &:not(.collapsed) {
             background-color: v.$color-secundario;
             color: v.$color-oscuro;
         }
-
-        &:active {
-            background-color: v.$color-oscuro;
-            color: v.$color-blanco;
-        }
-
-        &::after {
-            transition: transform 0.3s ease;
-        }
-
-        &:active::after {
-            filter: brightness(0) invert(1);
-        }
     }
 
-    .accordion-body {
+    .respuesta-flova {
         background-color: v.$color-blanco;
         color: v.$color-oscuro;
         padding: 20px;
         line-height: 1.6;
-
-        p {
-            color: v.$color-oscuro;
-        }
-    }
-}
-
-/* ACCESIBILIDAD */
-@media (prefers-reduced-motion: reduce) {
-    #accordionFlova {
-        .accordion-button,
-        .accordion-button::after {
-            transition: none;
-        }
     }
 }
 
 /* RESPONSIVE DESKTOP */
 @media (min-width: v.$desktop) {
-    #accordionFlova {
+    .acordeon-flova {
         grid-template-columns: repeat(2, 1fr);
-        grid-template-rows: repeat(3, auto);
-        grid-auto-flow: column;
         align-items: start;
     }
 }

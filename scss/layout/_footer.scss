@@ -1,5 +1,4 @@
 @use '../utilities/variables' as v;
-@use '../utilities/mixins' as m;
 
 /* FOOTER */
 footer {
@@ -19,10 +18,6 @@ footer {
         &:hover,
         &:active {
             color: v.$color-oscuro;
-        }
-
-        &:focus-visible {
-            @include m.foco(v.$color-oscuro, 2px, 3px);
         }
     }
 }

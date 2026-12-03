@@ -11,23 +11,19 @@
 }
 
 /* BOTÓN DEL FORMULARIO */
-form button {
+.formulario-contacto button {
     @extend %boton-base;
     @include m.button-variant(v.$color-oscuro);
 
-    width: 100%;
-    max-width: 70ch;
-    padding: 12px;
+    width: auto;
+    align-self: flex-start;
+    padding: 12px 32px;
     border: none;
     font-size: 1rem;
 
     &:hover {
-        background-color: v.$color-secundario;
-        color: v.$color-oscuro;
-    }
-
-    &:focus-visible {
-        @include m.foco(v.$color-oscuro, 2px, 3px);
+    background-color: v.$color-blanco;
+    color: v.$color-oscuro;
     }
 
     &:active {
@@ -46,10 +42,6 @@ form button {
         background-color: v.$color-oscuro;
         color: v.$color-blanco;
         border-color: v.$color-oscuro;
-    }
-
-    &:focus-visible {
-        @include m.foco(v.$color-oscuro, 3px, 3px);
     }
 
     &:active {

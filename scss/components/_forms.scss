@@ -12,39 +12,35 @@
     > p {
         color: v.$color-oscuro;
     }
-}
 
-form {
-    @include m.columna(v.$espaciado-mediano);
+    form {
+        @include m.columna(v.$espaciado-mediano);
 
-    p {
-        @include m.columna(v.$espaciado-pequeno);
-    }
-}
-
-label {
-    color: v.$color-oscuro;
-    font-weight: 600;
-}
-
-input,
-textarea {
-    width: 100%;
-    padding: v.$espaciado-base + 2px;
-    border: 1px solid v.$color-oscuro;
-    border-radius: v.$radio-componente;
-    background-color: v.$color-blanco;
-    color: v.$color-oscuro;
-    font-family: inherit;
-    font-size: 1rem;
-
-    &::placeholder {
-        color: v.$color-texto-nosotras;
-        opacity: 1;
+        p {
+            @include m.columna(v.$espaciado-pequeno);
+        }
     }
 
-    &:focus-visible {
-        @include m.foco(v.$color-oscuro, 2px, 2px);
+    label {
+        color: v.$color-oscuro;
+        font-weight: 600;
+    }
+
+    input,
+    textarea {
+        width: 100%;
+        padding: v.$espaciado-base + 2px;
+        border: 1px solid v.$color-oscuro;
+        border-radius: v.$radio-componente;
+        background-color: v.$color-blanco;
+        color: v.$color-oscuro;
+        font-family: inherit;
+        font-size: 1rem;
+
+        &::placeholder {
+            color: v.$color-texto-nosotras;
+            opacity: 1;
+        }
     }
 }
 
@@ -66,8 +62,6 @@ textarea {
 
             button {
                 grid-column: 1 / 3;
-                width: auto;
-                padding: 12px 32px;
                 justify-self: start;
             }
         }

@@ -1,22 +1,20 @@
 @use '../utilities/variables' as v;
-@use '../utilities/mixins' as m;
 
-/* CAROUSEL BOOTSTRAP */
-#carouselProyectos {
+/* CARRUSEL FLOVA */
+.carrusel-flova {
     width: 100%;
     max-width: 900px;
     margin: 0 auto;
     overflow: hidden;
     border-radius: v.$radio-componente;
 
-    .carousel-item img {
+    .diapositiva-flova img {
         width: 100%;
         height: 250px;
         object-fit: cover;
     }
 
-    .carousel-control-prev,
-    .carousel-control-next {
+    .control-flova {
         opacity: 1;
 
         transition: background-color 0.3s ease,
@@ -26,17 +24,12 @@
             background-color: v.$color-carousel-hover;
         }
 
-        &:focus-visible {
-            @include m.foco(v.$color-secundario, 3px, -4px);
-        }
-
         &:active {
             background-color: v.$color-carousel-active;
         }
     }
 
-    .carousel-control-prev-icon,
-    .carousel-control-next-icon {
+    .flecha-flova {
         background-color: v.$color-oscuro;
         border-radius: 50%;
         width: 40px;
@@ -44,42 +37,32 @@
         background-size: 60%;
     }
 
-    .carousel-indicators button {
+    .indicadores-flova button {
         background-color: v.$color-blanco;
         border: 2px solid v.$color-oscuro;
-        opacity: 1;
-
-        &.active {
-            background-color: v.$color-oscuro;
-            border-color: v.$color-blanco;
-        }
-
-        &:focus-visible {
-            @include m.foco(v.$color-secundario, 3px, 2px);
-        }
     }
 }
 
 /* RESPONSIVE TABLET */
 @media (min-width: v.$tablet) {
-    #carouselProyectos .carousel-item img {
+    .carrusel-flova .diapositiva-flova img {
         height: 350px;
     }
 }
 
 /* RESPONSIVE DESKTOP */
 @media (min-width: v.$desktop) {
-    #carouselProyectos .carousel-item img {
+    .carrusel-flova .diapositiva-flova img {
         height: 450px;
     }
 }
 
 /* RESPONSIVE DESKTOP GRANDE */
 @media (min-width: v.$desktop-grande) {
-    #carouselProyectos {
+    .carrusel-flova {
         max-width: 100%;
 
-        .carousel-item img {
+        .diapositiva-flova img {
             height: auto;
             object-fit: contain;
         }
